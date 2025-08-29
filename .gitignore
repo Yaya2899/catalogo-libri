@@ -1,0 +1,23 @@
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/out/
+frontend/build/
+
+# Java / backend build
+backend/.gradle/
+backend/build/
+backend/*.jar
+
+# Runtime / resources
+frontend/resources/backend/*.jar
+frontend/resources/jre/
+**/*.db
+
+# IDE / macOS
+.vscode/
+.idea/
+.DS_Store
+
+# general
+.env
